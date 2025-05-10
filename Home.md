@@ -4,7 +4,7 @@ The UofM-Fault-Simulation-Testbed-for-Rotating-Equipment consists of a platform 
 ## Database description
 Although multiple faults can be simultaneously induced on the testbed, the database is composed of data sets with vibration signals of two distinct rotating machines ([image 2](https://drive.google.com/file/d/1KVbWYW7mL9nqJiGLbRcqub3Ulmi3ViM2/view?usp=sharing)) operating in several degradation conditions of unbalance and mechanical looseness. The rotating machines selected for this database are significantly different, as depicted in [image 2](https://drive.google.com/file/d/1KVbWYW7mL9nqJiGLbRcqub3Ulmi3ViM2/view?usp=sharing). Machine 1 has a 10 $mm$ diameter shaft 960 $mm$ long and two aluminum disks of approximately 3.4 $kg$, width of 18 $mm$, and outer diameter of 150 $mm$  attached to the machine shaft to increase system's inertia. On the other hand, machine 2 is composed of a 10 $mm$ diameter shaft 660 $mm$ long with one disk attached to the shaft. When both machines are compared, it can be concluded that machine 1 presents higher inertia and lower stiffness when compared to machine 2, leading to significantly different dynamic behavior, which is depicted in [image 3](https://drive.google.com/file/d/1JB5ilGumk_LdCRRZFJ5Z07NGvhI0D-Y-/view?usp=drive_link).
 
-To build the database, the vibration of both machines is collected when the systems experience different unbalance or mechanical looseness levels. All data sets are composed of 4 time-series displacement signals (one from each inductive sensor) of at least 30 $s$ duration recorded at a sample-frequency of 10 $kHz$. The testbed presents two IF6030 inductive analog sensors near each bearing, accurately measuring mechanical vibration in vertical and horizontal directions using National Instrument LabView and a myRIO-1900. Each data set experimentally demonstrates the machine behavior for a unique severity of one mechanical fault, originating one distinct operating condition per data set, as shown in [image 4](https://drive.google.com/file/d/12DjziPI3JOqYJiGK-tZdmU2gSAwgfBD3/view?usp=sharing). 
+To build the database, the vibration of both machines is collected when the systems experience different unbalance or mechanical looseness levels. All data sets are composed of 4 time-series displacement signals (one from each inductive sensor) of at least 30 $s$ duration recorded at a sample-frequency of 10 $kHz$. The testbed presents two IF6030 inductive analog sensors near each bearing, accurately measuring mechanical vibration in vertical and horizontal directions using National Instrument LabView and a myRIO-1900. Each data set experimentally demonstrates the machine behavior for a unique severity of one mechanical fault, originating one distinct operating condition per data set, as shown in [image 4](https://drive.google.com/file/d/12DjziPI3JOqYJiGK-tZdmU2gSAwgfBD3/view?usp=sharing). The rule of thumb is that the higher the operating condition number, the higher the severity of the fault.
 
 The signals are in mV and need to be converted to mm using the sensor and data acquisition system sensitivity. 
    
@@ -14,9 +14,9 @@ The signals are in mV and need to be converted to mm using the sensor and data a
 * sens_prob3   = 1/3100 # [mm/mV] Prob 3 sensitivity 
 * sens_prob4   = 1/3100 # [mm/mV] Prob 4 sensitivity
 
-## Individual Dataset description 
+## Individual Data set description 
 
-All the datasets are in a .lvm format. The way the data is saved on the .lvm file is presented below:
+All the data sets are in a .lvm format. The way the data is saved on the .lvm file is presented below:
 **OBS:** Refer to [image 1](https://drive.google.com/file/d/13Zrx77L_z7o0V7Fgm34pfWxXfzqFMriP/view?usp=sharing) to identify the probes on the actual system.
 
 ### Machine 1 -  Unbalance - Rotating speed: **750 rpm**
