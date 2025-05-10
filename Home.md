@@ -14,10 +14,14 @@ The signals are in mV and need to be converted to mm using the sensor and data a
 * sens_prob3   = 1/3100 # [mm/mV] Prob 3 sensitivity 
 * sens_prob4   = 1/3100 # [mm/mV] Prob 4 sensitivity
 
+
 ## Individual Data set description 
 
 All the data sets are in a .lvm format. The way the data is saved on the .lvm file is presented below:
-**OBS:** Refer to [image 1](https://drive.google.com/file/d/13Zrx77L_z7o0V7Fgm34pfWxXfzqFMriP/view?usp=sharing) to identify the probes on the actual system.
+
+**OBS 1:** Refer to [image 1](https://drive.google.com/file/d/13Zrx77L_z7o0V7Fgm34pfWxXfzqFMriP/view?usp=sharing) to identify the probes on the actual system.
+
+**OBS 2:** The file  [Converting .lvm file to dataframe](https://github.com/ipereiraumich/UofM-Fault-Simulation-Testbed-for-Rotating-Equipment/blob/main/Converting%20.lvm%20file%20to%20dataframe) shows how to extract data from a .lvm file to a Pandas dataframe.
 
 ### Machine 1 -  Unbalance - Rotating speed: **750 rpm** - Data set can be downloaded [here](https://drive.google.com/file/d/1rjrSVkfxXYo6RFrCbwi5fmAUTP33p9r8/view?usp=drive_link).
 
