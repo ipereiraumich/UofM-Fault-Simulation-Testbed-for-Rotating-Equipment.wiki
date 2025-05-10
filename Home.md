@@ -19,28 +19,28 @@ The signals are in mV and need to be converted to mm using the sensor and data a
 All the data sets are in a .lvm format. The way the data is saved on the .lvm file is presented below:
 **OBS:** Refer to [image 1](https://drive.google.com/file/d/13Zrx77L_z7o0V7Fgm34pfWxXfzqFMriP/view?usp=sharing) to identify the probes on the actual system.
 
-### Machine 1 -  Unbalance - Rotating speed: **750 rpm**
+### Machine 1 -  Unbalance - Rotating speed: **750 rpm** - Data set can be downloaded [here](https://drive.google.com/file/d/1rjrSVkfxXYo6RFrCbwi5fmAUTP33p9r8/view?usp=drive_link).
 
 * prob 1 = **data[:,2]** # Extracting experimental data from the dataframe - Vertical proximity prob 1
 * prob 2 = **data[:,1]** # Extracting experimental data from the dataframe - Horizontal proximity prob 2
 * prob 3 = **data[:,4]** # Extracting experimental data from the dataframe - Vertical proximity prob 3
 * prob 4 = **data[:,3]** # Extracting experimental data from the dataframe - Horizontal proximity prob 4
 
-### Machine 1 -  Mechanical Looseness - Rotating speed: **750 rpm**
+### Machine 1 -  Mechanical Looseness - Rotating speed: **750 rpm** - Data set can be downloaded [here](https://drive.google.com/file/d/1xhyyNhh-xeeVCFSAPXpUkuMj_PWIk0vK/view?usp=sharing).
 
 * prob 1 = data[:,1] # Vertical proximity sensor 1
 * prob 2 = data[:,2] # Horizontal proximity sensor 2
 * prob 3 = data[:,3] # Vertical proximity sensor 3
 * prob 4 = data[:,4] # Horizontal proximity sensor 4
 
-### Machine 2 -  Unbalance - Rotating speed: **1000 rpm**
+### Machine 2 -  Unbalance - Rotating speed: **1000 rpm** - Data set can be downloaded [here](https://drive.google.com/file/d/14CaRC3DGBYduW_lbYqBNNCiYPBGcOKYS/view?usp=drive_link).
 
 * prob 1 = data[:,1] # Vertical proximity sensor 1
 * prob 2 = data[:,2] # Horizontal proximity sensor 2
 * prob 3 = data[:,3] # Vertical proximity sensor 3
 * prob 4 = data[:,4] # Horizontal proximity sensor 4
 
-### Machine 2 -  Mechanical Looseness - Rotating speed: **1000 rpm**
+### Machine 2 -  Mechanical Looseness - Rotating speed: **1000 rpm** - Data set can be downloaded [here](https://drive.google.com/file/d/13RKKHxWZWS6TbSUywhX147wwbV2qcLME/view?usp=sharing).
 
 * prob 1 = data[:,1] # Vertical proximity sensor 1
 * prob 2 = data[:,2] # Horizontal proximity sensor 2
