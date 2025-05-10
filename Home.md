@@ -7,18 +7,26 @@ To build the database, the vibration of both machines is collected when the syst
 The signals are in mV and need to be converted to mm using the sensor and data acquisition system sensitivity. 
    
 myrio_sen    = 1/0.41 # [mV/mV] Data acquisition system sensitivity
+
 sens_prob1   = 1/3100 # [mm/mV] Prob 1 sensitivity 
+
 sens_prob2   = 1/3021 # [mm/mV] Prob 2 sensitivity
+
 sens_prob3   = 1/3100 # [mm/mV] Prob 3 sensitivity 
+
 sens_prob4   = 1/3100 # [mm/mV] Prob 4 sensitivity
 
 All the datasets are in a .lvm format. The way the data is saved on the .lvm file is presented below:
 OBS: Refer to [image 1](https://drive.google.com/file/d/13Zrx77L_z7o0V7Fgm34pfWxXfzqFMriP/view?usp=sharing) to identify the probes.
 
 Machine 2 -  Mechanical Looseness
+
 prob 1 = data[:,1] # Vertical proximity sensor 1
+
 prob 2 = data[:,2] # Horizontal proximity sensor 2
+
 prob 3 = data[:,3] # Vertical proximity sensor 3
+
 prob 4 = data[:,4] # Horizontal proximity sensor 4
 
 
